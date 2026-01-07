@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>Welcome to my simple calculator page!</h2>
+    <p id="numbers"></p>
+    <p id="result"></p>
+
+    <script>
+        // Step 1: Get two numbers using prompt
+        let num1 = Number(prompt("Enter the first number:"));
+        let num2 = Number(prompt("Enter the second number:"));
+
+        // Step 2: Perform operations
+        let sum = num1 + num2;
+        let diff = num1 - num2;
+        let mult = num1 * num2;
+        let div = num1 / num2;
+        let mod = num1 % num2;
+    
+
+        // Step 3: Display numbers and results using document.write()
+        // Display the numbers
+        document.write("Numbers: " + num1 + ", " + num2);
+        document.write("<br>");
+
+        // Display the sum
+        document.write("Sum: " + sum);
+        document.write("<br>");
+
+        // Display the difference
+        document.write("Difference: " + diff);
+        document.write("<br>");
+
+        // Display the product
+        document.write("Product: " + mult);
+        document.write("<br>");
+
+        // Display the quotient
+        document.write("Quotient: " + div);
+        document.write("<br>");
+
+        // Display the remainder
+        document.write("Remainder: " + mod);
+        document.write("<br>");
+
+        // Step 4: Display results using innerHTML
+        // Display the numbers
+        document.getElementById("numbers").innerHTML =
+        "Numbers: " + num1 + ", " + num2 + "<br>";
+
+        // Display the sum, difference, product, quotient, and remainder
+        document.getElementById("result").innerHTML =
+         "Sum: " + sum + "<br>Difference: " + diff + "<br>Product: " + mult + "<br>Quotient: " + div + "<br>Remainder: " + mod;
+    </script>
+</body>
+</html>
